@@ -1,0 +1,32 @@
+:root{
+    --bg_dark_color:#000000;
+    --bg_light_dark_color:#5e5a5a;
+    --bg_light_color:#ffffff;
+    --text_dark_color:#000000;
+    --text_light_color:#ffffff;
+    --optional_color:orangered
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+}
+body{
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.aside{
+    position: fixed;
+    width: 270px;
+    height: 100%;
+    background: var(--bg_dark_color);
+    color: var(--text_light_color);
+}
+.child-container{
+    height: 100vh;
+    background:var(--bg_light_dark_color) ;
+    color: var(--text_light_color);
+}
